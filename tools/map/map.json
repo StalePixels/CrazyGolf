@@ -1,0 +1,739 @@
+[
+ {
+  "id": "tape/start",
+  "kind": "container",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 0,
+    "length": 45
+   }
+  ],
+  "used_by": "the head of the TZX, a text of the tool that made it, and the start of block 1"
+ },
+ {
+  "id": "tape/program_header",
+  "kind": "header",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 45,
+    "length": 19
+   }
+  ],
+  "used_by": "LOAD"
+ },
+ {
+  "id": "tape/program_start",
+  "kind": "container",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 64,
+    "length": 6
+   }
+  ],
+  "used_by": "the block of TZX, and its flag byte"
+ },
+ {
+  "id": "program/start",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 70,
+    "length": 274
+   }
+  ],
+  "address": 23755,
+  "lines": [
+   10,
+   100
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "program/course",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 344,
+    "length": 1012
+   }
+  ],
+  "address": 24029,
+  "lines": [
+   200,
+   280
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "program/aim",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 1356,
+    "length": 808
+   }
+  ],
+  "address": 25041,
+  "lines": [
+   300,
+   380
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "program/shot",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 2164,
+    "length": 849
+   }
+  ],
+  "address": 25849,
+  "lines": [
+   390,
+   475
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "program/hole",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 3013,
+    "length": 546
+   }
+  ],
+  "address": 26698,
+  "lines": [
+   480,
+   530
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "program/end",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 3559,
+    "length": 640
+   }
+  ],
+  "address": 27244,
+  "lines": [
+   550,
+   590
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "program/title",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 4199,
+    "length": 1136
+   }
+  ],
+  "address": 27884,
+  "lines": [
+   600,
+   720
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "program/hole1",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 5335,
+    "length": 323
+   }
+  ],
+  "address": 29020,
+  "lines": [
+   1000,
+   1060
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "program/hole2",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 5658,
+    "length": 770
+   }
+  ],
+  "address": 29343,
+  "lines": [
+   1500,
+   1580
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "program/hole3",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 6428,
+    "length": 622
+   }
+  ],
+  "address": 30113,
+  "lines": [
+   2000,
+   2070
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "program/hole4",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 7050,
+    "length": 301
+   }
+  ],
+  "address": 30735,
+  "lines": [
+   2500,
+   2520
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "program/hole5",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 7351,
+    "length": 804
+   }
+  ],
+  "address": 31036,
+  "lines": [
+   3000,
+   3090
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "program/hole6",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 8155,
+    "length": 720
+   }
+  ],
+  "address": 31840,
+  "lines": [
+   3500,
+   3580
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "program/hole7",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 8875,
+    "length": 1164
+   }
+  ],
+  "address": 32560,
+  "lines": [
+   4000,
+   4090
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "program/hole8",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 10039,
+    "length": 1335
+   }
+  ],
+  "address": 33724,
+  "lines": [
+   4500,
+   4680
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "program/clear",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 11374,
+    "length": 76
+   }
+  ],
+  "address": 35059,
+  "lines": [
+   4900,
+   4900
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "program/joystick",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 11450,
+    "length": 195
+   }
+  ],
+  "address": 35135,
+  "lines": [
+   5005,
+   6060
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "program/comments",
+  "kind": "basic",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 11645,
+    "length": 1550
+   }
+  ],
+  "address": 35330,
+  "lines": [
+   7000,
+   8250
+  ],
+  "used_by": "BASIC"
+ },
+ {
+  "id": "variables/numbers",
+  "kind": "variables",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 13195,
+    "length": 237
+   }
+  ],
+  "address": 36880,
+  "used_by": "BASIC, from the first line on"
+ },
+ {
+  "id": "tables/paper",
+  "kind": "array",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 13432,
+    "length": 46
+   }
+  ],
+  "address": 37117,
+  "used_by": "x"
+ },
+ {
+  "id": "tables/border",
+  "kind": "array",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 13478,
+    "length": 46
+   }
+  ],
+  "address": 37163,
+  "used_by": "y"
+ },
+ {
+  "id": "tables/arrows",
+  "kind": "text_array",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 13524,
+    "length": 24
+   }
+  ],
+  "address": 37209,
+  "used_by": "a$"
+ },
+ {
+  "id": "tables/arrow_rows",
+  "kind": "array",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 13548,
+    "length": 86
+   }
+  ],
+  "address": 37233,
+  "used_by": "s"
+ },
+ {
+  "id": "tables/arrow_columns",
+  "kind": "array",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 13634,
+    "length": 86
+   }
+  ],
+  "address": 37319,
+  "used_by": "q"
+ },
+ {
+  "id": "tables/step_y",
+  "kind": "array",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 13720,
+    "length": 86
+   }
+  ],
+  "address": 37405,
+  "used_by": "j"
+ },
+ {
+  "id": "tables/step_x",
+  "kind": "array",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 13806,
+    "length": 86
+   }
+  ],
+  "address": 37491,
+  "used_by": "k"
+ },
+ {
+  "id": "variables/last",
+  "kind": "variables",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 13892,
+    "length": 59
+   }
+  ],
+  "address": 37577,
+  "used_by": "BASIC"
+ },
+ {
+  "id": "tape/program_end",
+  "kind": "container",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 13951,
+    "length": 6
+   }
+  ],
+  "used_by": "the checksum and the start of the next block"
+ },
+ {
+  "id": "tape/loading_header",
+  "kind": "header",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 13957,
+    "length": 19
+   }
+  ],
+  "used_by": "LOAD"
+ },
+ {
+  "id": "tape/loading_start",
+  "kind": "container",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 13976,
+    "length": 6
+   }
+  ],
+  "used_by": "the block of TZX, and its flag byte"
+ },
+ {
+  "id": "loading/screen",
+  "kind": "screen",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 13982,
+    "length": 6912
+   }
+  ],
+  "address": 16384,
+  "used_by": "LOAD SCREEN$"
+ },
+ {
+  "id": "tape/loading_end",
+  "kind": "container",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 20894,
+    "length": 6
+   }
+  ],
+  "used_by": "the checksum and the start of the next block"
+ },
+ {
+  "id": "tape/code_header",
+  "kind": "header",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 20900,
+    "length": 19
+   }
+  ],
+  "used_by": "LOAD"
+ },
+ {
+  "id": "tape/code_start",
+  "kind": "container",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 20919,
+    "length": 6
+   }
+  ],
+  "used_by": "the block of TZX, and its flag byte"
+ },
+ {
+  "id": "title/screen",
+  "kind": "screen",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 20925,
+    "length": 6912
+   }
+  ],
+  "address": 50000,
+  "used_by": "line 640"
+ },
+ {
+  "id": "code/gap1",
+  "kind": "unused",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 27837,
+    "length": 188
+   }
+  ],
+  "address": 56912,
+  "used_by": "nothing"
+ },
+ {
+  "id": "code/title",
+  "kind": "code",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 28025,
+    "length": 12
+   }
+  ],
+  "address": 57100,
+  "used_by": "line 640"
+ },
+ {
+  "id": "code/gap2",
+  "kind": "unused",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 28037,
+    "length": 1144
+   }
+  ],
+  "address": 57112,
+  "used_by": "nothing"
+ },
+ {
+  "id": "letters/font",
+  "kind": "font",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 29181,
+    "length": 768
+   }
+  ],
+  "address": 58256,
+  "count": 96,
+  "used_by": "PRINT, from the space on"
+ },
+ {
+  "id": "code/gap3",
+  "kind": "unused",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 29949,
+    "length": 76
+   }
+  ],
+  "address": 59024,
+  "used_by": "nothing"
+ },
+ {
+  "id": "code/ball",
+  "kind": "code",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 30025,
+    "length": 66
+   }
+  ],
+  "address": 59100,
+  "used_by": "line 410"
+ },
+ {
+  "id": "code/gap4",
+  "kind": "unused",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 30091,
+    "length": 84
+   }
+  ],
+  "address": 59166,
+  "used_by": "nothing"
+ },
+ {
+  "id": "code/way",
+  "kind": "variables",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 30175,
+    "length": 3
+   }
+  ],
+  "address": 59250,
+  "used_by": "line 390 puts the way of the ball here"
+ },
+ {
+  "id": "code/gap5",
+  "kind": "unused",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 30178,
+    "length": 17
+   }
+  ],
+  "address": 59253,
+  "used_by": "nothing"
+ },
+ {
+  "id": "tape/code_end",
+  "kind": "container",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 30195,
+    "length": 6
+   }
+  ],
+  "used_by": "the checksum and the start of the next block"
+ },
+ {
+  "id": "tape/letters_header",
+  "kind": "header",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 30201,
+    "length": 19
+   }
+  ],
+  "used_by": "LOAD"
+ },
+ {
+  "id": "tape/letters_start",
+  "kind": "container",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 30220,
+    "length": 6
+   }
+  ],
+  "used_by": "the block of TZX, and its flag byte"
+ },
+ {
+  "id": "letters/drawn",
+  "kind": "font",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 30226,
+    "length": 168
+   }
+  ],
+  "address": 65368,
+  "count": 21,
+  "used_by": "PRINT, characters 144 to 164"
+ },
+ {
+  "id": "tape/letters_end",
+  "kind": "container",
+  "pieces": [
+   {
+    "file": 1,
+    "offset": 30394,
+    "length": 1
+   }
+  ],
+  "used_by": "the checksum"
+ }
+]

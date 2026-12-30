@@ -1,0 +1,48 @@
+0 until game_state 1
+1 press A
+20 release
+21 until game_state 3
+24 snap hole1
+25 press _
+33 release
+34 until game_state 2
+35 until game_state 3
+38 snap hole2
+39 press _
+47 release
+48 until game_state 2
+49 until game_state 3
+52 snap hole3
+53 press _
+61 release
+62 until game_state 2
+63 until game_state 3
+66 snap hole4
+67 press _
+75 release
+76 until game_state 2
+77 until game_state 3
+80 snap hole5
+81 press _
+89 release
+90 until game_state 2
+91 until game_state 3
+94 snap hole6
+95 press _
+103 release
+104 until game_state 2
+105 until game_state 3
+108 snap hole7
+109 press _
+117 release
+118 until game_state 2
+119 until game_state 3
+122 snap hole8
+123 press _
+131 release
+132 until game_state 6
+138 snap over
+139 show ticks_late 2
+140 until game_state 1
+142 show total 2
+143 end

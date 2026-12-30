@@ -1,0 +1,250 @@
+{
+ "regions": [
+  {
+   "name": "tape",
+   "page": 48,
+   "first": 0,
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 0,
+     "length": 30395
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "tape",
+   "region": "tape",
+   "page": 52,
+   "pages": 7,
+   "pictures": [
+    "title",
+    "things"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "name": "title",
+   "first": 0,
+   "count": 256
+  },
+  {
+   "name": "things",
+   "first": 0,
+   "count": 64
+  }
+ ],
+ "pictures": [
+  {
+   "id": "title/screen",
+   "region": "tape",
+   "address": 20925,
+   "kind": "screen",
+   "sets": [
+    "title"
+   ]
+  },
+  {
+   "id": "things/arrow0",
+   "region": "tape",
+   "address": 30226,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/arrow1",
+   "region": "tape",
+   "address": 30234,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/arrow2",
+   "region": "tape",
+   "address": 30242,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/arrow3",
+   "region": "tape",
+   "address": 30250,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/arrow4",
+   "region": "tape",
+   "address": 30258,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/arrow5",
+   "region": "tape",
+   "address": 30266,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/arrow6",
+   "region": "tape",
+   "address": 30274,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/arrow7",
+   "region": "tape",
+   "address": 30282,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/arrow8",
+   "region": "tape",
+   "address": 30290,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/arrow9",
+   "region": "tape",
+   "address": 30298,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/arrow10",
+   "region": "tape",
+   "address": 30306,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/arrow11",
+   "region": "tape",
+   "address": 30314,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/arrow12",
+   "region": "tape",
+   "address": 30322,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/arrow13",
+   "region": "tape",
+   "address": 30330,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/arrow14",
+   "region": "tape",
+   "address": 30338,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/arrow15",
+   "region": "tape",
+   "address": 30346,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/flag",
+   "region": "tape",
+   "address": 30354,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/cup",
+   "region": "tape",
+   "address": 30362,
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "things"
+   ]
+  }
+ ],
+ "data": []
+}

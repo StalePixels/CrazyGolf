@@ -1,0 +1,14 @@
+0 until game_state 1
+2 press A
+20 release
+21 until game_state 3
+22 show voice_late 2
+24 press _
+32 release
+33 until game_state 2
+34 until game_state 3
+400 show voice_late 2
+401 show ticks_late 2
+1100 show voice_late 2
+1101 show ticks_late 2
+1102 end

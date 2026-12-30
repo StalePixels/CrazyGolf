@@ -1,0 +1,39 @@
+0 until game_state 1
+1 snap title
+2 press A
+20 release
+21 until game_state 3
+22 press _
+30 release
+31 until game_state 2
+32 until game_state 3
+33 press _
+41 release
+42 until game_state 2
+43 until game_state 3
+44 press _
+52 release
+53 until game_state 2
+54 until game_state 3
+55 poke club 0 0b
+56 poke range 0 0000f000
+57 press #
+63 release
+64 until game_state 4
+190 snap toys
+191 until game_state 3
+192 press _
+200 release
+201 until game_state 2
+202 until game_state 3
+203 press _
+211 release
+212 until game_state 2
+213 until game_state 3
+214 poke club 0 0e
+215 poke range 0 0000f000
+216 press #
+222 release
+223 until game_state 4
+330 snap sea
+331 end

@@ -1,0 +1,24 @@
+0 until game_state 1
+1 press A
+20 release
+21 until game_state 3
+22 press W
+200 release
+201 press P
+225 release
+260 show ball_x 2
+261 show ball_y 2
+262 show club 1
+263 show range 4
+264 show seed 2
+265 show ticks_late 2
+266 log ball_x 2
+267 log ball_y 2
+268 press #
+274 release
+275 until game_state 4
+276 until game_state 3
+277 log ball_x 0
+278 show ticks_late 2
+279 show strokes 2
+280 end

@@ -1,0 +1,18 @@
+0 until game_state 1
+1 press A
+20 release
+21 until game_state 3
+22 poke ball_x 0 eb00
+23 poke ball_y 0 5a00
+24 poke club 0 09
+25 poke range 0 00007800
+30 press #
+36 release
+37 until game_state 5
+41 snap falls
+60 until game_state 2
+61 until game_state 3
+62 show hole 1
+63 show total 2
+64 show ball_x 2
+65 end
