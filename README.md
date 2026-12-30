@@ -4,6 +4,18 @@ Crazy Golf by J. Dale (Mr. Micro, 1983), enhanced for the ZX Spectrum Next with 
 
 You get new pictures for the title and every hole, a ball that moves pixel by pixel, and the original's courses, tones and rules. The original could speak with a Currah µSpeech. This one speaks on every Next, and says the same things.
 
+<img src="docs/screenshots/title.png" width="320" height="256" alt="The title screen, with two golf balls, a castle and a windmill"> <img src="docs/screenshots/toys.png" width="320" height="256" alt="Hole 4: a tiled floor with rows of round bumpers"> <img src="docs/screenshots/sea.png" width="320" height="256" alt="Hole 6: curved coral walls round pools with palm trees">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Crazy Golf Enhancer](https://spun.nextbestnetwork.com/catalogue/xx06sj). On a Next with SPUN:
+
+```
+.spun get xx06sj
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/xx06sj/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/crazy_golf](https://www.stalepixels.com/dev/spooge/crazy_golf/).
+
 ## What you need
 
 - A ZX Spectrum Next.
